@@ -1,0 +1,12 @@
+<root>
+  <genome>
+    <id>G001</id>
+    <species>Escherichia coli</species>
+    <taxonomy>Bacteria;Proteobacteria;Gammaproteobacteria</taxonomy>
+  </genome>
+  <genome>
+    <id>G002</id>
+    <species>Salmonella enterica</species>
+    <taxonomy>Bacteria;Proteobacteria;Gammaproteobacteria</taxonomy>
+  </genome>
+</root>

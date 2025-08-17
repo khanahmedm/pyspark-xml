@@ -1,0 +1,12 @@
+<root>
+  <genome>
+    <id>G005</id>
+    <species>Mycobacterium tuberculosis</species>
+    <taxonomy>Bacteria;Actinobacteria;Actinobacteria</taxonomy>
+  </genome>
+  <genome>
+    <id>G006</id>
+    <species>Corynebacterium diphtheriae</species>
+    <taxonomy>Bacteria;Actinobacteria;Actinobacteria</taxonomy>
+  </genome>
+</root>

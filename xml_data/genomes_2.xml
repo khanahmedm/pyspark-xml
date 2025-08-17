@@ -1,0 +1,12 @@
+<root>
+  <genome>
+    <id>G003</id>
+    <species>Bacillus subtilis</species>
+    <taxonomy>Bacteria;Firmicutes;Bacilli</taxonomy>
+  </genome>
+  <genome>
+    <id>G004</id>
+    <species>Staphylococcus aureus</species>
+    <taxonomy>Bacteria;Firmicutes;Bacilli</taxonomy>
+  </genome>
+</root>
